@@ -1,0 +1,311 @@
+/* =========================================================
+   Login y registro · estilos
+   Orden: 1 variables · 2 base · 3 estructura · 4 piezas · 5 escritorio
+   Primero se escribe para MÓVIL y al final se añade el ESCRITORIO.
+   ========================================================= */
+
+/* ---------- 1. Variables: los colores de Figma (con su nombre de Figma) ---------- */
+:root {
+  --marca: #2563EB;          /* Background/Brand/Default */
+  --marca-hover: #1D4ED8;    /* Background/Brand/Hover */
+  --sobre-marca: #F5F8FF;    /* Text/Brand/On Brand (texto sobre el azul) */
+  --texto: #1E1E1E;          /* Text/Default/Default */
+  --texto-suave: #757575;    /* Text/Default/Secondary */
+  --error: #900B09;          /* Text/Danger/Default */
+  --borde: #D9D9D9;          /* Border/Default/Default */
+  --fondo: #FFFFFF;          /* Background/Default/Default */
+  --neutro: #E3E3E3;         /* Background/Neutral/Tertiary (botones sociales) */
+  --neutro-hover: #CDCDCD;
+  --neutro-borde: #767676;   /* Border/Neutral/Secondary */
+}
+
+/* ---------- 2. Base ---------- */
+* {
+  box-sizing: border-box;    /* el padding y el borde no suman al ancho */
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+/* ---------- 3. Estructura (los frames de Figma) ---------- */
+
+/* Columna formulario: logo arriba y el formulario centrado debajo */
+.columna {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.circulo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--marca);
+}
+
+/* Zona central: ocupa el resto del alto y centra el formulario */
+.zona-central {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+}
+
+/* Formulario: 440 px como máximo y 24 px entre bloques */
+.formulario {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* El panel azul no se ve en el móvil */
+.panel {
+  display: none;
+}
+
+/* ---------- 4. Piezas (los componentes de Figma) ---------- */
+
+/* Título y subtítulo (Text Content Heading) */
+.encabezado {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.encabezado h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.encabezado p {
+  font-size: 20px;
+  color: var(--texto-suave);
+}
+
+/* Grupo de campos */
+.campos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Nombre y apellido: uno debajo de otro en el móvil */
+.fila {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Un campo: etiqueta, (ayuda), caja y mensaje de error */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ayuda {
+  color: var(--texto-suave);
+}
+
+/* La caja contiene el input y el ojo */
+.caja {
+  position: relative;        /* el ojo se coloca respecto a la caja */
+}
+
+.caja input {
+  width: 100%;
+  height: 40px;
+  padding: 0 48px 0 16px;    /* a la derecha deja sitio para el ojo */
+  font-family: inherit;
+  font-size: 16px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+}
+
+/* El ojo: "Ignorar auto layout" en Figma = position: absolute en CSS */
+.ojo {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.ojo img {
+  display: block;
+}
+
+/* Mensaje de error: oculto hasta que el campo tenga la clase "error" */
+.error-texto {
+  display: none;
+  font-size: 14px;
+  color: var(--error);
+}
+
+/* Variante Estado=Error */
+.campo.error input {
+  border-color: var(--error);
+}
+
+.campo.error .error-texto {
+  display: block;
+}
+
+/* Recordar usuario ←→ ¿olvidaste la contraseña? */
+.opciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.casilla {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Enlaces */
+.enlace {
+  color: var(--marca);
+}
+
+.volver img {
+  vertical-align: middle;
+}
+
+/* "¿No tienes una cuenta? Registrarse" */
+.pregunta {
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+/* Botones */
+.boton {
+  height: 40px;
+  padding: 0 12px;
+  font-family: inherit;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.boton-principal {
+  width: 100%;
+  color: var(--sobre-marca);
+  background-color: var(--marca);
+  border: 1px solid var(--marca);
+}
+
+.boton-principal:hover {
+  background-color: var(--marca-hover);
+}
+
+.boton-neutro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: var(--texto);
+  background-color: var(--neutro);
+  border: 1px solid var(--neutro-borde);
+}
+
+.boton-neutro:hover {
+  background-color: var(--neutro-hover);
+}
+
+/* Separador: línea · texto · línea */
+.separador {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--texto-suave);
+}
+
+.linea {
+  flex: 1;
+  height: 1px;
+  background-color: var(--borde);
+}
+
+/* Botones sociales: uno debajo de otro en el móvil */
+.sociales {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ---------- 5. Escritorio (a partir de 960 px de ancho) ---------- */
+@media (min-width: 960px) {
+
+  /* Dos columnas: formulario a la izquierda y panel azul a la derecha */
+  .pantalla {
+    display: flex;
+  }
+
+  .columna {
+    width: 50%;
+    padding: 48px 64px;
+  }
+
+  .panel {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 64px;
+    text-align: center;
+    color: var(--sobre-marca);
+    background-color: var(--marca);
+  }
+
+  .panel h2 {
+    font-size: 48px;
+    font-weight: 700;
+  }
+
+  .panel p {
+    font-size: 20px;
+  }
+
+  /* Nombre y apellido, y los botones sociales, en fila */
+  .fila,
+  .sociales {
+    flex-direction: row;
+  }
+
+  .fila .campo,
+  .sociales .boton {
+    flex: 1;                 /* se reparten el ancho a partes iguales */
+  }
+}

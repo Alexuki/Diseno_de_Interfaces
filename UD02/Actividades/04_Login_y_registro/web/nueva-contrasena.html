@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nueva contraseña · Diseño de Interfaces</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- 05 Nueva contraseña -->
+  <div class="pantalla">
+
+    <main class="columna">
+      <a class="logo" href="index.html"><span class="circulo"></span>Diseño de Interfaces</a>
+
+      <div class="zona-central">
+        <form class="formulario" id="form-nueva" novalidate>
+
+          <div class="encabezado">
+            <h1>Crea una nueva contraseña</h1>
+            <p>Debe ser distinta de la anterior.</p>
+          </div>
+
+          <div class="campos">
+            <div class="campo">
+              <label for="password">Nueva contraseña</label>
+              <p class="ayuda">Mínimo 8 caracteres, con una mayúscula y un número</p>
+              <div class="caja">
+                <input type="password" id="password" placeholder="••••••••">
+                <button type="button" class="ojo"><img src="img/ojo-tachado.svg" alt="Mostrar contraseña"></button>
+              </div>
+              <p class="error-texto"></p>
+            </div>
+
+            <div class="campo">
+              <label for="password2">Repite la contraseña</label>
+              <div class="caja">
+                <input type="password" id="password2" placeholder="••••••••">
+                <button type="button" class="ojo"><img src="img/ojo-tachado.svg" alt="Mostrar contraseña"></button>
+              </div>
+              <p class="error-texto"></p>
+            </div>
+          </div>
+
+          <button type="submit" class="boton boton-principal">Guardar contraseña</button>
+
+        </form>
+      </div>
+    </main>
+
+    <aside class="panel">
+      <h2>Cambiando contraseña</h2>
+      <p>Elige una contraseña segura que no uses en otros sitios</p>
+    </aside>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

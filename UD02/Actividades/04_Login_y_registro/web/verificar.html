@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verifica tu correo · Diseño de Interfaces</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- 04 Verificar código (si el código no es correcto, se ve como la 04b) -->
+  <div class="pantalla">
+
+    <main class="columna">
+      <a class="logo" href="index.html"><span class="circulo"></span>Diseño de Interfaces</a>
+
+      <div class="zona-central">
+        <form class="formulario" id="form-verificar" novalidate>
+
+          <p><a class="enlace volver" href="index.html"><img src="img/volver.svg" alt=""> Volver</a></p>
+
+          <div class="encabezado">
+            <h1>Verifica tu correo</h1>
+            <p>Hemos enviado un código de verificación a tu correo.</p>
+          </div>
+
+          <div class="campo">
+            <label for="codigo">Código de verificación</label>
+            <div class="caja"><input type="text" id="codigo" placeholder="482719"></div>
+            <p class="error-texto"></p>
+          </div>
+
+          <p class="pregunta">¿No te ha llegado? <a class="enlace" href="#" id="reenviar">Reenviar código</a></p>
+
+          <button type="submit" class="boton boton-principal">Verificar</button>
+
+          <p class="pregunta">(Prueba sin servidor: el código correcto es 482719)</p>
+
+        </form>
+      </div>
+    </main>
+
+    <aside class="panel">
+      <h2>Comprueba tu correo</h2>
+      <p>Usamos un código para confirmar que eres tú</p>
+    </aside>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
