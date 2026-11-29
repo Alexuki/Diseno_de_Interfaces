@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacto y reservas de Nami Ramen-ya">
+  <title>Contacto · Nami Ramen-ya</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="estilos_comunes.css">
+  <link rel="stylesheet" href="estilos_contacto.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header id="cabecera">
+    <a class="logo" id="logo" href="index.html"><span class="circulo"></span>Nami</a>
+    <button type="button" id="boton-menu" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Menú principal">
+      <ul id="lista-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="conocenos.html">Conócenos</a></li>
+        <li><a href="carta.html">Carta</a></li>
+        <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+      </ul>
+      <a class="boton" id="boton-reservar" href="contacto.html" title="Escríbenos para reservar mesa">Reservar</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="bloque suave corto" id="encabezado">
+      <nav class="migas" id="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a> › Contacto</nav>
+      <h1>Contacto</h1>
+      <p>Escríbenos para reservar o resolver cualquier duda. Los campos con * son obligatorios.</p>
+    </section>
+
+    <section class="bloque" id="zona-contacto">
+      <div class="dos-columnas" id="contacto-columnas">
+
+        <section id="localizacion">
+          <h2>Dónde estamos</h2>
+          <img src="img/fachada.webp" alt="Fachada del restaurante Nami">
+          <address>Carrer de Sueca, 27 · 46006 Valencia<br>Teléfono: <a href="tel:+34963000000">963 00 00 00</a><br>Correo: <a href="mailto:hola@namiramen.es">hola@namiramen.es</a></address>
+          <p><a class="boton secundario" href="https://www.google.com/maps?q=Carrer+de+Sueca+27+Valencia" target="_blank">Ver en Google Maps</a></p>
+        </section>
+
+        <section id="escribenos">
+          <h2>Escríbenos</h2>
+          <form id="formulario" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" placeholder="Lucía Gómez">
+              <p class="error-texto"></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo *</label>
+              <input type="email" id="correo" placeholder="lucia@correo.com">
+              <p class="error-texto"></p>
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" placeholder="600 000 000" title="Opcional: 9 cifras">
+              <p class="error-texto"></p>
+            </div>
+            <div class="campo">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" rows="4" placeholder="Quiero reservar una mesa para cuatro personas el viernes."></textarea>
+              <p class="error-texto"></p>
+            </div>
+            <div class="campo casilla">
+              <input type="checkbox" id="privacidad">
+              <label for="privacidad">Acepto la política de privacidad *</label>
+              <p class="error-texto"></p>
+            </div>
+            <button type="submit" class="boton" id="enviar">Enviar mensaje</button>
+            <p id="aviso" role="status"></p>
+          </form>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <footer id="pie">
+    <div class="pie-columnas" id="pie-columnas">
+      <section id="pie-nami"><h2>Nami Ramen-ya</h2><p>Ramen de caldo lento<br>en el barrio de Ruzafa.</p></section>
+      <section id="pie-direccion"><h2>Dónde estamos</h2><address>Carrer de Sueca, 27<br>46006 Valencia</address></section>
+      <section id="pie-horario"><h2>Horario</h2><p>Mar – Dom: 13:00 – 16:00<br>y 20:00 – 23:30</p></section>
+    </div>
+    <p id="autor">© 2026 Nami Ramen-ya · Diseño y desarrollo: Alejandro Martínez Corral · Fotos: Unsplash</p>
+  </footer>
+
+  <script src="js/comun.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

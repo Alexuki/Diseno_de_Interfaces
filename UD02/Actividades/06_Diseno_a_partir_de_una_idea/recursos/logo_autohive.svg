@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo AutoHive redibujado a partir de Bikes_1.jpg. Editable en Inkscape: cada pieza es un solo trazado con su nombre. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1120" height="304" viewBox="78 62 1120 304">
+  <title>AutoHive</title>
+  <g id="icono" inkscape:label="Icono" inkscape:groupmode="layer">
+    <path id="onda" inkscape:label="Onda naranja" fill="#FE5915" d="M188 200 C228 150 275 122 325 124 C405 128 420 222 600 237 C490 243 430 228 385 192 C345 160 290 145 240 168 C222 176 204 188 188 200 Z"/>
+    <path id="coche" inkscape:label="Silueta del coche" fill="#000000" d="M390 114 C470 78 560 64 640 67 C750 71 835 108 908 157 L862 158 C790 112 710 88 625 90 C535 92 472 106 470 128 C472 160 560 184 660 186 C760 188 860 178 970 181 C1075 184 1150 202 1195 238 C1135 208 1065 199 960 201 C860 203 760 216 660 214 C570 213 490 202 432 165 C406 147 391 130 390 114 Z"/>
+  </g>
+  <g id="texto" inkscape:label="Texto" inkscape:groupmode="layer">
+    <g id="auto" inkscape:label="AUTO" fill="#FE5915">
+      <path id="letra-A" d="M78 362 L138 265 Q142 258 150 258 H160 Q168 258 172 265 L232 362 H129 L144 337 H187 L155 286 L109 362 Z"/>
+      <path id="letra-U" d="M230 258 H258 V320 Q258 337 275 337 H311 Q328 337 328 320 V258 H357 V324 Q357 362 319 362 H268 Q230 362 230 324 Z"/>
+      <path id="letra-T" d="M364 258 H483 L470 284 H436 V362 H406 V284 H378 Z"/>
+      <path id="letra-O" fill-rule="evenodd" d="M513 258 H575 Q613 258 613 296 V324 Q613 362 575 362 H513 Q475 362 475 324 V296 Q475 258 513 258 Z M520 284 Q504 284 504 300 V321 Q504 337 520 337 H568 Q584 337 584 321 V300 Q584 284 568 284 Z"/>
+    </g>
+    <g id="hive" inkscape:label="HIVE" fill="#000000">
+      <path id="letra-H" d="M627 258 H656 V297 H709 V258 H738 V362 H709 V322 H656 V362 H627 Z"/>
+      <path id="letra-I" d="M760 258 H789 V362 H760 Z"/>
+      <path id="letra-V" d="M798 258 H833 L874 325 L915 258 H950 L891 355 Q887 362 879 362 H869 Q861 362 857 355 Z"/>
+      <path id="letra-E" d="M962 258 H1069 L1054 283 H991 V298 H1061 V322 H991 V337 H1069 L1054 362 H962 Z"/>
+    </g>
+  </g>
+</svg>
