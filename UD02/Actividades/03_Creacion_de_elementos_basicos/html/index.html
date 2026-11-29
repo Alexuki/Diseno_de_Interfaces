@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Actividad Final</title>
+        <link rel="stylesheet" href="../css/styles.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <h1>Actividad Final</h1>
+            <p>Permite acceder a las actividades creadas en la Tarea 3.</p>
+            <p>Tiene una zona de contenido donde se muestre la interfaz correspondiente.</p>
+        </header>
+
+        <div class="controles">
+            <label for="actividad">Seleccionar actividad</label>
+
+            <!-- autocomplete off para que vuelva a la priemra opción al recragar la página -->
+            <select name="actividad" id="actividad" autocomplete="off">
+                <option value="actividad1.html">Actividad 1 - Botón básico</option>
+				<option value="actividad2.html">Actividad 2 - Múltiples botones</option>
+				<option value="actividad3.html">Actividad 3 - Campo de texto</option>
+				<option value="actividad4.html">Actividad 4 - Nombre y apellidos</option>
+				<option value="actividad5.html">Actividad 5 - Ventanas emergentes</option>
+				<option value="actividad6.html">Actividad 6 - Menú desplegable</option>
+				<option value="actividad7.html">Actividad 7 - Campo de contraseña</option>
+				<option value="actividad8.html">Actividad 8 - Radio buttons</option>
+				<option value="actividad9.html">Actividad 9 - Checkbox</option>
+				<option value="actividad10.html">Actividad 10 - Barra de navegación</option>
+            </select>
+            
+            <button id="btnCargar">Cargar actividad</button>
+        </div>
+
+        <main class="contenido">
+            <!-- Estado vacío: texto + rectángulo gris (skeleton) donde irá la actividad.
+            El id está en el div para que el JS oculte las dos cosas a la vez -->
+            <div id="instrucciones" class="placeholder">
+                <p>Selecciona una actividad y pulsa el botón para mostrarla aquí.</p>
+                <div class="skeleton"></div>
+            </div>
+            <iframe class="oculto" id="visor" title="Actividad seleccionada"></iframe>     
+        </main>
+
+        <footer class="footer">
+            <p>Alejandro Martínez Corral | Diseño de Interfaces Web </p>
+            <p>UD2: Elementos compositivos de la UI - Tarea 3: Creación de elementos básicos</p>
+        </footer>
+
+        <script src="../js/index.js"></script>
+        
+    </body>
+    
+</html>

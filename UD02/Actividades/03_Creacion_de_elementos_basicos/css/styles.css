@@ -1,0 +1,295 @@
+/* Variables: colores y medidas que se repiten */
+:root {
+    --primario: #2563eb;
+    --primario-oscuro: #1d4ed8;
+    --violeta: #7c3aed;
+    --gris: #64748b;
+    --fondo: #f1f5f9;
+    --texto: #1e293b;
+    --radio: 8px;
+}
+
+/* El padding y el borde cuentan dentro del ancho */
+* {
+    box-sizing: border-box;
+}
+
+/* Columna a toda la altura: cabecera, contenido y pie */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    text-align: center;
+}
+
+.header {
+    padding: 32px 16px;
+    background: linear-gradient(135deg, var(--primario), var(--violeta));
+    color: white;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    margin: 8px 0 0;
+    opacity: 0.85;
+}
+
+.main {
+    width: 90%;
+    max-width: 480px;
+    margin: 32px auto;
+    padding: 24px;
+    background: white;
+    border-radius: var(--radio);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: var(--radio);
+    background: var(--primario);
+    color: white;
+    font-family: inherit;   /* los botones no heredan la fuente del body */
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primario-oscuro);
+}
+
+/* Pie: banda oscura; margin-top: auto lo empuja al fondo de la ventana */
+.footer {
+    margin-top: auto; /* ASí queda pegado a la parte inferior de la página */
+    padding: 16px;
+    background: var(--texto);
+    color: #cbd5e1;
+    font-size: 0.85rem;
+}
+
+.footer p {
+    margin: 4px 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+#btnCancelar {
+    background-color: gray;
+}
+
+input:not([type="checkbox"], [type="radio"]),
+select {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: var(--radio);
+    font-family: inherit;   /* los inputs no heredan la fuente del body */
+    font-size: 1rem;
+}
+
+input:not([type="checkbox"], [type="radio"]):focus,
+select:focus {
+    outline: 2px solid var(--primario);
+    border-color: transparent;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    margin-bottom: 16px;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.warning {
+    color: darkred;
+}
+
+dialog {
+    border: none;
+    border-radius: var(--radio);
+    padding: 24px;
+}
+
+dialog h2 {
+    margin: 0 0 12px;
+}
+
+dialog #mensaje {
+    margin: 0 0 24px;
+    padding: 0;
+}
+
+/* Capa tras el diálogo que oscurece el contenido de la página */
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Colores pastel: fondo suave y texto oscuro del mismo tono para que se lea bien */
+.color-red   {
+    background-color: #f9d0d3;
+    color: #8a3b42;
+}
+
+.color-green {
+    background-color: #cdeccf;
+    color: #3b6e45;
+}
+
+.color-blue  {
+    background-color: #cfe0f5;
+    color: #3a5a85;
+}
+
+select {
+    cursor: pointer;
+    appearance: none; /* quitar la apariencia por defecto del select */
+    /* Apariencia del select usando flecha personalizada dibujada con svg
+    background define: color, imagen (sin que se repita) y la posición*/
+    background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2364748b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;
+}
+
+.sin-margen-inferior {
+    margin-bottom: 0;
+}
+
+.fila {
+    display: flex;
+    gap: 8px;
+}
+
+.fila select {
+    flex: 1;
+}
+
+#mensaje {
+    padding: 8px;
+    margin: 16px 0 0;
+    border-radius: var(--radio);
+}
+
+#mensaje:empty {
+    display: none;        /* Mientras no hay texto, no ocupa espacio */
+}
+
+fieldset {
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    border: 1px solid gray;     /* Igual que los inputs */
+    border-radius: var(--radio);
+    text-align: start;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 6px;     /* Hueco a los lados del título sobre la línea */
+}
+
+fieldset label {
+    display: block;     /* Una opción por línea */
+    padding: 6px 0;
+    cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--primario);
+    margin-right: 8px;
+}
+
+fieldset label:has(input:checked) {
+    font-weight: bold;
+    color: var(--primario);
+}
+
+.section {
+    display: none;
+}
+
+.section.visible {
+    display: block;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    background: black;
+}
+
+.navbar a {
+    padding: 14px 16px;
+    color: #AAA;
+    text-decoration: none;                 /* Sin subrayado de enlace */
+    border-bottom: 3px solid transparent;  /* Hueco para marca de seleccionado */
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.navbar a:hover {
+    color: white;
+}
+
+.navbar a.activo {
+    color: white;
+    border-bottom-color: var(--primario);
+}
+
+.section h2 {
+    margin-top: 0;
+}
+
+.controles {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+}
+
+.contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin: 18px;
+    border: 1px solid gray;
+}
+
+.contenido iframe {
+    border: none;
+    flex:1;
+    min-height: 400px;
+    width: 100%;
+}
+
+/* Estado vacío del visor: ocupa el mismo hueco que el iframe */
+.placeholder {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0 16px 16px;
+}
+
+.skeleton {
+    flex: 1;
+    background-color: var(--gris);
+    border-radius: var(--radio);
+}
+
+.oculto {
+    display: none;
+}

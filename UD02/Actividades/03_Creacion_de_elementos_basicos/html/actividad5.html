@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Actividad 5</title>
+        <link rel="stylesheet" href="../css/styles.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <h1>Actividad 5</h1>
+            <p>Uso de ventanas y mensajes.</p>
+            <p>Al pulsar el botón solicita al usuario su edad mediante una ventana emergente.</p>
+            <p>Posteriormente, se muestra un mensaje indicando la edad introducida por el usuario.</p>
+        </header>
+
+        <main class="main">
+
+            <button id="btnEdad">Introducir edad</button>
+
+            <dialog id="dialogEdad">
+                <form method="dialog">
+                    <h2>Introduce tu edad</h2>
+                    <div class="campo">
+                        <label for="inputEdad">Edad</label>
+                        <input type="number" id="inputEdad" min="0" step="1" required>
+                    </div>
+                    
+                    <div class="buttons">
+                        <button value="aceptar">Aceptar</button>
+                        <button id="btnCancelar" value="cancelar" formnovalidate>Cancelar</button> <!-- Ponemos formnovalidate para que se salte la validación y podamos cerrar el diálogo -->
+                    </div>
+                    
+                </form>
+            </dialog>
+
+            <!-- Diálogo personalizado para mostrar el mensaje tras enviar la edad
+            Para evitar que muestre el genérico del alert que tiene un título "file://" -->
+            <dialog id="dialogMensaje">
+                <form method="dialog">
+                    <h2>Mensaje</h2>
+                    <p id="mensaje"></p>
+                    <div class="buttons">
+                        <button value="ok">Aceptar</button>
+                    </div>
+                </form>
+            </dialog>
+
+        </main>
+
+        <footer class="footer">
+            <p>Alejandro Martínez Corral | Diseño de Interfaces Web </p>
+            <p>UD2: Elementos compositivos de la UI - Tarea 3: Creación de elementos básicos</p>
+        </footer>
+
+        <script src="../js/actividad5.js"></script>
+        
+    </body>
+    
+</html>
