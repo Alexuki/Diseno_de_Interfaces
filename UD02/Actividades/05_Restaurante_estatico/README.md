@@ -1,13 +1,13 @@
 # Actividad 5 · Restaurante estático (Nami Ramen-ya)
 
-**Figma:** https://www.figma.com/design/xcKkydjljK7365iNx0WC4X/UD2---Actividad-5---Concepto--Copia-
+**Figma:** https://www.figma.com/design/xcKkydjljK7365iNx0WC4X/UD2---Actividad-5---Restaurante-est%C3%A1tico
 
 ## Carpetas
 
 | Carpeta | Qué contiene |
 |---|---|
-| [restaurante/](restaurante/) | La web: 4 páginas, sus CSS, `js/`, `img/` y `diseño.pdf` (modelo de diseño). Empieza por [index.html](restaurante/index.html) |
-| [figma/](figma/) | PNG de las pantallas, los componentes y los fundamentos, y el enlace a Figma |
+| [restaurante-html/](restaurante-html/) | La web: 4 páginas, sus CSS, `js/` e `img/`. Empieza por [index.html](restaurante-html/index.html) |
+| [restaurante-figma/](restaurante-figma/) | PNG de las pantallas, los componentes y los fundamentos, el enlace a Figma y [diseño.pdf](restaurante-figma/diseño.pdf) (modelo de diseño) |
 
 ## Fuentes de las imágenes
 
@@ -58,4 +58,4 @@ Sin nada seleccionado, el plugin crea una capa nueva. Si no carga: descargar la 
 
 ## Entrega
 
-`MARTINEZ_CORRAL_ALEJANDRO_Restaurante.zip` con la carpeta `restaurante/`.
+`MARTINEZ_CORRAL_ALEJANDRO_Restaurante.zip`. El enunciado pide una sola carpeta `restaurante/` con la web y `diseño.pdf` juntos: al entregar, copiar ahí el contenido de `restaurante-html/` y el PDF de `restaurante-figma/`.
