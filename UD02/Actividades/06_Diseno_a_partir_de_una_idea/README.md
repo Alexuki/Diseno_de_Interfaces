@@ -1,6 +1,6 @@
 # Actividad 6 · Diseño a partir de una idea (AutoHive, bicicletas)
 
-**Figma:** https://www.figma.com/design/G9lp2m7KohGfjFSFDpwiEY/UD2---Actividad-6---Concepto--Copia-
+**Figma:** https://www.figma.com/design/G9lp2m7KohGfjFSFDpwiEY/
 
 Idea elegida: **Bicicletas**, [Bikes_1.jpg](<UD2 - Diseños iniciales/Bikes_1.jpg>) (index) y [Bikes_2.jpg](<UD2 - Diseños iniciales/Bikes_2.jpg>) (elementos compositivos).
 
