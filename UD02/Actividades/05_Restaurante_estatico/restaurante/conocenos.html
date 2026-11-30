@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conócenos · Nami Ramen-ya</title>
+
+  <!-- Fuentes, estilos comunes y estilos de la página -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="estilos_comunes.css">
+  <link rel="stylesheet" href="estilos_conocenos.css">
+</head>
+
+<body>
+
+  <!-- CABECERA: igual en las 4 páginas -->
+  <header id="cabecera">
+    <a id="logo" href="index.html" title="Ir a la portada">
+      <span id="circulo"></span>
+      Nami
+    </a>
+
+    <nav id="menu">
+      <a href="index.html" title="Ir a la portada">Inicio</a>
+      <a href="conocenos.html" class="activo" title="Nuestra historia">Conócenos</a>
+      <a href="carta.html" title="Platos, precios y alérgenos">Carta</a>
+      <a href="contacto.html" title="Dónde estamos y reservas">Contacto</a>
+    </nav>
+  </header>
+
+
+  <!-- CONTENIDO: Propio de la página -->
+  <main id="contenido">
+
+    <!-- Introducción -->
+    <section class="bloque suave" id="introduccion">
+      <div class="dos-columnas" id="introduccion-columnas">
+        <div id="introduccion-texto">
+          <!-- Migas de pan -->
+          <nav class="migas" id="migas">
+            <a href="index.html" title="Volver a la portada">Inicio</a> › Conócenos
+          </nav>
+
+          <h1>Nuestra historia</h1>
+          <p>Nami nació de una obsesión: encontrar en Santiago un cuenco de ramen como los de Hakata. No lo encontramos, así que lo hicimos.</p>
+        </div>
+
+        <img class="foto" src="img/fachada.webp" alt="Fachada del restaurante Nami">
+      </div>
+    </section>
+
+
+    <!-- Momentos -->
+    <section class="bloque" id="momentos">
+      <h2>Tres momentos</h2>
+
+      <div class="rejilla" id="rejilla-momentos">
+        <article class="tarjeta" id="momento-2016">
+          <img class="foto" src="img/conocenos/farolillos.webp" alt="Farolillos de una calle japonesa">
+          <p class="ano">2016</p>
+          <h3>El viaje</h3>
+          <p>Aiko aprende a hacer caldo en un puesto de Hakata.</p>
+        </article>
+
+        <article class="tarjeta" id="momento-2019">
+          <img class="foto" src="img/conocenos/olla_fideos.webp" alt="Escurriendo fideos en la cocina">
+          <p class="ano">2019</p>
+          <h3>El mercado</h3>
+          <p>Primer puesto en el Mercado de Abastos, con seis taburetes.</p>
+        </article>
+
+        <article class="tarjeta" id="momento-2021">
+          <img class="foto" src="img/portada_ramen.webp" alt="Cuenco de ramen">
+          <p class="ano">2021</p>
+          <h3>Abrimos Nami</h3>
+          <p>Local propio, con la barra y la cocina a la vista.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PIE: igual en las 4 páginas -->
+  <footer id="pie">
+    <div class="rejilla" id="pie-columnas">
+      <section id="pie-nami">
+        <h3>Nami Ramen-ya</h3>
+        <p>Ramen de caldo lento en la zona vieja de Santiago.</p>
+      </section>
+
+      <section id="pie-direccion">
+        <h3>Dónde estamos</h3>
+        <p>Rúa do Vilar, 27, 15705 Santiago de Compostela</p>
+      </section>
+
+      <section id="pie-horario">
+        <h3>Horario</h3>
+        <p>Mar – Dom: 13:00 – 16:00 y 20:00 – 23:30</p>
+      </section>
+    </div>
+
+    <p id="autor">Alejandro Martínez Corral - Fotos: Unsplash - 2026</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/comun.js"></script>
+</body>
+
+</html>

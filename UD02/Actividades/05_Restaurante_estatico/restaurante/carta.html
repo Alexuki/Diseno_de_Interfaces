@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta · Nami Ramen-ya</title>
+
+  <!-- Fuentes, estilos comunes y estilos de la página -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="estilos_comunes.css">
+  <link rel="stylesheet" href="estilos_carta.css">
+</head>
+
+<body>
+
+  <!-- CABECERA: igual en las 4 páginas -->
+  <header id="cabecera">
+    <a id="logo" href="index.html" title="Ir a la portada">
+      <span id="circulo"></span>
+      Nami
+    </a>
+
+    <nav id="menu">
+      <a href="index.html" title="Ir a la portada">Inicio</a>
+      <a href="conocenos.html" title="Nuestra historia">Conócenos</a>
+      <a href="carta.html" class="activo" title="Platos, precios y alérgenos">Carta</a>
+      <a href="contacto.html" title="Dónde estamos y reservas">Contacto</a>
+    </nav>
+  </header>
+
+
+  <!-- CONTENIDO: Propio de la página -->
+  <main id="contenido">
+
+    <!-- Encabezado -->
+    <section class="bloque suave" id="encabezado">
+      <!-- Migas de pan -->
+      <nav class="migas" id="migas">
+        <a href="index.html" title="Volver a la portada">Inicio</a> › Carta
+      </nav>
+
+      <h1>Nuestra carta</h1>
+      <p>Un producto, seis maneras de entenderlo. En cada plato tienes sus alérgenos.</p>
+    </section>
+
+
+    <!-- Aperitivos -->
+    <section class="bloque" id="aperitivos">
+      <h2>Aperitivos</h2>
+
+      <div class="rejilla" id="rejilla-aperitivos">
+        <article class="tarjeta" id="plato-gyozas">
+          <img class="foto" src="img/carta/gyozas.webp" alt="Plato de Gyozas">
+          <h3>Gyozas</h3>
+          <p class="precio">6,90 €</p>
+          <p>Seis empanadillas de cerdo y col a la plancha.</p>
+          <p class="alergenos">Alérgenos: gluten y soja</p>
+        </article>
+
+        <article class="tarjeta" id="plato-edamame">
+          <img class="foto" src="img/carta/edamame.webp" alt="Plato de Edamame">
+          <h3>Edamame</h3>
+          <p class="precio">4,50 €</p>
+          <p>Vainas de soja al vapor con sal y lima.</p>
+          <p class="alergenos">Alérgenos: soja</p>
+        </article>
+
+        <article class="tarjeta" id="plato-takoyaki">
+          <img class="foto" src="img/carta/takoyaki.webp" alt="Plato de Takoyaki">
+          <h3>Takoyaki</h3>
+          <p class="precio">7,50 €</p>
+          <p>Seis buñuelos de pulpo con mayonesa japonesa.</p>
+          <p class="alergenos">Alérgenos: gluten, huevo y moluscos</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Ramen -->
+    <section class="bloque suave" id="ramen">
+      <h2>Ramen</h2>
+
+      <div class="rejilla" id="rejilla-ramen">
+        <article class="tarjeta" id="plato-shoyu">
+          <img class="foto" src="img/carta/ramen_shoyu.webp" alt="Plato de Shoyu">
+          <h3>Shoyu</h3>
+          <p class="precio">12,90 €</p>
+          <p>Caldo de pollo con soja, chashu, naruto y nori.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y pescado</p>
+        </article>
+
+        <article class="tarjeta" id="plato-miso">
+          <img class="foto" src="img/ramen_miso.webp" alt="Plato de Miso">
+          <h3>Miso</h3>
+          <p class="precio">13,90 €</p>
+          <p>Miso rojo, maíz salteado y una nuez de mantequilla.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y lácteos</p>
+        </article>
+
+        <article class="tarjeta" id="plato-tonkotsu">
+          <img class="foto" src="img/ramen_tonkotsu.webp" alt="Plato de Tonkotsu">
+          <h3>Tonkotsu</h3>
+          <p class="precio">14,50 €</p>
+          <p>Caldo de cerdo de doce horas, chashu y huevo marinado.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y huevo</p>
+        </article>
+
+        <article class="tarjeta" id="plato-shio">
+          <img class="foto" src="img/carta/ramen_shio.webp" alt="Plato de Shio">
+          <h3>Shio</h3>
+          <p class="precio">12,90 €</p>
+          <p>Caldo ligero de pollo y marisco con sal marina.</p>
+          <p class="alergenos">Alérgenos: gluten y marisco</p>
+        </article>
+
+        <article class="tarjeta" id="plato-tantanmen">
+          <img class="foto" src="img/ramen_tantanmen.webp" alt="Plato de Tantanmen">
+          <h3>Tantanmen</h3>
+          <p class="precio">14,90 €</p>
+          <p>Pasta de sésamo, aceite de chile casero y cerdo picante.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y sésamo</p>
+        </article>
+
+        <article class="tarjeta" id="plato-yasai">
+          <img class="foto" src="img/carta/ramen_yasai.webp" alt="Plato de Yasai">
+          <h3>Yasai</h3>
+          <p class="precio">12,50 €</p>
+          <p>Caldo de verduras y shiitake. Vegano.</p>
+          <p class="alergenos">Alérgenos: gluten y soja</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Postres -->
+    <section class="bloque" id="postres">
+      <h2>Postres</h2>
+
+      <div class="rejilla" id="rejilla-postres">
+        <article class="tarjeta" id="plato-mochi">
+          <img class="foto" src="img/carta/mochi.webp" alt="Plato de Mochi helado">
+          <h3>Mochi helado</h3>
+          <p class="precio">5,90 €</p>
+          <p>Tres bolitas de arroz rellenas de helado.</p>
+          <p class="alergenos">Alérgenos: lácteos</p>
+        </article>
+
+        <article class="tarjeta" id="plato-dorayaki">
+          <img class="foto" src="img/carta/dorayaki.webp" alt="Plato de Dorayaki">
+          <h3>Dorayaki</h3>
+          <p class="precio">5,50 €</p>
+          <p>Tortitas rellenas de crema de judía dulce.</p>
+          <p class="alergenos">Alérgenos: gluten y huevo</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Vídeo -->
+    <section class="bloque suave" id="seccion-video">
+      <h2>Así se monta un ramen</h2>
+
+      <video id="video" src="img/carta/asi_se_monta_un_ramen.webm" poster="img/carta/video_portada.webp" controls></video>
+    </section>
+
+  </main>
+
+
+  <!-- PIE: igual en las 4 páginas -->
+  <footer id="pie">
+    <div class="rejilla" id="pie-columnas">
+      <section id="pie-nami">
+        <h3>Nami Ramen-ya</h3>
+        <p>Ramen de caldo lento en la zona vieja de Santiago.</p>
+      </section>
+
+      <section id="pie-direccion">
+        <h3>Dónde estamos</h3>
+        <p>Rúa do Vilar, 27, 15705 Santiago de Compostela</p>
+      </section>
+
+      <section id="pie-horario">
+        <h3>Horario</h3>
+        <p>Mar – Dom: 13:00 – 16:00 y 20:00 – 23:30</p>
+      </section>
+    </div>
+
+    <p id="autor">Alejandro Martínez Corral - Fotos: Unsplash - 2026</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/comun.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Nami Ramen-ya</title>
+
+  <!-- Fuentes, estilos comunes y estilos de la página -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="estilos_comunes.css">
+  <link rel="stylesheet" href="estilos_index.css">
+</head>
+
+<body>
+
+  <!-- CABECERA: igual en las 4 páginas -->
+  <header id="cabecera">
+    <a id="logo" href="index.html" title="Ir a la portada">
+      <span id="circulo"></span>
+      Nami
+    </a>
+
+    <nav id="menu">
+      <a href="index.html" class="activo" title="Ir a la portada">Inicio</a>
+      <a href="conocenos.html" title="Nuestra historia">Conócenos</a>
+      <a href="carta.html" title="Platos, precios y alérgenos">Carta</a>
+      <a href="contacto.html" title="Dónde estamos y reservas">Contacto</a>
+    </nav>
+  </header>
+
+
+  <!-- CONTENIDO: Propio de la página -->
+  <main id="contenido">
+
+    <!-- Portada -->
+    <section class="bloque suave" id="portada">
+      <div class="dos-columnas" id="portada-columnas">
+        <div id="portada-texto">
+          <h1>Caldo lento, fideos de la casa</h1>
+          <p>Doce horas de caldo, fideos que amasamos cada mañana y una barra donde ver cómo se monta tu cuenco.</p>
+          <a class="boton" href="carta.html">Ver la carta</a>
+          <a class="boton secundario" href="contacto.html">Reservar mesa</a>
+        </div>
+
+        <img class="foto" src="img/portada_ramen.webp" alt="Cuenco de ramen con huevo, gambas y verduras">
+      </div>
+    </section>
+
+
+    <!-- Destacados -->
+    <section class="bloque" id="mas-pedidos">
+      <h2>Los más pedidos</h2>
+
+      <div class="rejilla" id="rejilla-mas-pedidos">
+        <article class="tarjeta" id="plato-tonkotsu">
+          <img class="foto" src="img/ramen_tonkotsu.webp" alt="Plato de Tonkotsu">
+          <h3>Tonkotsu</h3>
+          <p class="precio">14,50 €</p>
+          <p>Caldo de cerdo de doce horas, chashu y huevo marinado.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y huevo</p>
+        </article>
+
+        <article class="tarjeta" id="plato-miso">
+          <img class="foto" src="img/ramen_miso.webp" alt="Plato de Miso">
+          <h3>Miso</h3>
+          <p class="precio">13,90 €</p>
+          <p>Miso rojo, maíz salteado y una nuez de mantequilla.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y lácteos</p>
+        </article>
+
+        <article class="tarjeta" id="plato-tantanmen">
+          <img class="foto" src="img/ramen_tantanmen.webp" alt="Plato de Tantanmen">
+          <h3>Tantanmen</h3>
+          <p class="precio">14,90 €</p>
+          <p>Pasta de sésamo, aceite de chile casero y cerdo picante.</p>
+          <p class="alergenos">Alérgenos: gluten, soja y sésamo</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Historia -->
+    <section class="bloque suave" id="historia">
+      <div class="dos-columnas" id="historia-columnas">
+        <img class="foto" src="img/fachada.webp" alt="Fachada del restaurante Nami">
+
+        <div id="historia-texto">
+          <h2>De Fukuoka a Santiago</h2>
+          <p>Aiko y Marc se conocieron en un puesto de ramen de Hakata. Hoy repiten aquel caldo en Santiago de Compostela, con producto gallego.</p>
+          <a class="boton secundario" href="conocenos.html">Nuestra historia</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PIE: igual en las 4 páginas -->
+  <footer id="pie">
+    <div class="rejilla" id="pie-columnas">
+      <section id="pie-nami">
+        <h3>Nami Ramen-ya</h3>
+        <p>Ramen de caldo lento en la zona vieja de Santiago.</p>
+      </section>
+
+      <section id="pie-direccion">
+        <h3>Dónde estamos</h3>
+        <p>Rúa do Vilar, 27, 15705 Santiago de Compostela</p>
+      </section>
+
+      <section id="pie-horario">
+        <h3>Horario</h3>
+        <p>Mar – Dom: 13:00 – 16:00 y 20:00 – 23:30</p>
+      </section>
+    </div>
+
+    <p id="autor">Alejandro Martínez Corral - Fotos: Unsplash - 2026</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/comun.js"></script>
+</body>
+
+</html>

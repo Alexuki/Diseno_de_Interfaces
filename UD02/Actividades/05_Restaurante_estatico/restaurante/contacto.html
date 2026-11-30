@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Nami Ramen-ya</title>
+
+  <!-- Fuentes, estilos comunes y estilos de la página -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="estilos_comunes.css">
+  <link rel="stylesheet" href="estilos_contacto.css">
+</head>
+
+<body>
+
+  <!-- CABECERA: igual en las 4 páginas -->
+  <header id="cabecera">
+    <a id="logo" href="index.html" title="Ir a la portada">
+      <span id="circulo"></span>
+      Nami
+    </a>
+
+    <nav id="menu">
+      <a href="index.html" title="Ir a la portada">Inicio</a>
+      <a href="conocenos.html" title="Nuestra historia">Conócenos</a>
+      <a href="carta.html" title="Platos, precios y alérgenos">Carta</a>
+      <a href="contacto.html" class="activo" title="Dónde estamos y reservas">Contacto</a>
+    </nav>
+  </header>
+
+
+  <!-- CONTENIDO: Propio de la página -->
+  <main id="contenido">
+
+    <!-- Encabezado -->
+    <section class="bloque suave" id="encabezado">
+      <!-- Migas de pan -->
+      <nav class="migas" id="migas">
+        <a href="index.html" title="Volver a la portada">Inicio</a> › Contacto
+      </nav>
+
+      <h1>Contacto</h1>
+      <p>Escríbenos para reservar o resolver cualquier duda. Los campos con * son obligatorios.</p>
+    </section>
+
+
+    <!-- Localización y formulario -->
+    <section class="bloque" id="zona-contacto">
+      <div class="dos-columnas" id="contacto-columnas">
+
+        <section id="localizacion">
+          <h2>Dónde estamos</h2>
+          <img class="foto" src="img/fachada.webp" alt="Fachada del restaurante Nami">
+          <p>Rúa do Vilar, 27 · 15705 Santiago de Compostela</p>
+          <p>Teléfono: 981 00 00 00</p>
+          <p>Correo: hola@namiramen.es</p>
+          <a class="boton secundario" href="https://www.google.com/maps?q=Rua+do+Vilar+27+Santiago+de+Compostela">Ver en Google Maps</a>
+        </section>
+
+        <section id="escribenos">
+          <h2>Escríbenos</h2>
+
+          <!-- Formulario: Aplicar novalidate y se valida con contacto.js -->
+          <form id="formulario" novalidate>
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" placeholder="Lucía Gómez" title="Mínimo 3 letras">
+            <p class="error" id="error-nombre"></p>
+
+            <label for="correo">Correo *</label>
+            <input type="email" id="correo" placeholder="lucia@correo.com" title="nombre@dominio.com">
+            <p class="error" id="error-correo"></p>
+
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" rows="4" placeholder="Quiero reservar una mesa para cuatro." title="Mínimo 10 letras"></textarea>
+            <p class="error" id="error-mensaje"></p>
+
+            <label for="privacidad">
+              <input type="checkbox" id="privacidad">
+              Acepto la política de privacidad *
+            </label>
+            <p class="error" id="error-privacidad"></p>
+
+            <button class="boton" id="enviar" type="submit">Enviar mensaje</button>
+            <p id="aviso"></p>
+          </form>
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PIE: igual en las 4 páginas -->
+  <footer id="pie">
+    <div class="rejilla" id="pie-columnas">
+      <section id="pie-nami">
+        <h3>Nami Ramen-ya</h3>
+        <p>Ramen de caldo lento en la zona vieja de Santiago.</p>
+      </section>
+
+      <section id="pie-direccion">
+        <h3>Dónde estamos</h3>
+        <p>Rúa do Vilar, 27, 15705 Santiago de Compostela</p>
+      </section>
+
+      <section id="pie-horario">
+        <h3>Horario</h3>
+        <p>Mar – Dom: 13:00 – 16:00 y 20:00 – 23:30</p>
+      </section>
+    </div>
+
+    <p id="autor">Alejandro Martínez Corral - Fotos: Unsplash - 2026</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/comun.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+
+</html>

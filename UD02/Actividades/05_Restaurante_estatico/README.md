@@ -6,12 +6,12 @@
 
 | Carpeta | Qué contiene |
 |---|---|
-| [restaurante-html/](restaurante-html/) | La web: 4 páginas, sus CSS, `js/` e `img/`. Empieza por [index.html](restaurante-html/index.html) |
-| [restaurante-figma/](restaurante-figma/) | PNG de las pantallas, los componentes y los fundamentos, el enlace a Figma y [diseño.pdf](restaurante-figma/diseño.pdf) (modelo de diseño) |
+| [restaurante/](restaurante/) | La web: 4 páginas, sus CSS, `js/`, `img/` y [diseño.pdf](restaurante/diseño.pdf) (modelo de diseño). Empieza por [index.html](restaurante/index.html) |
+| [restaurante-figma/](restaurante-figma/) | Boceto inicial en Figma: PNG de las pantallas, los componentes y los fundamentos, y el enlace. La web final es más sencilla (menos colores, sin botón de reserva en la cabecera ni teléfono en el formulario) y sitúa el restaurante en Santiago |
 
 ## Fuentes de las imágenes
 
-Los números son los de las pantallas: 01 Inicio, 02 Conócenos, 03 Carta, 04 Contacto y 04b Contacto con errores.
+Los números son los de las pantallas: 01 Inicio, 02 Conócenos, 03 Carta, 04 Contacto y 04b Contacto con errores (la 04b solo está en Figma; en la web son los mensajes que muestra el JS).
 
 | Foto | Dónde sale | Buscar | Autor | Fuente |
 |---|---|---|---|---|
@@ -40,8 +40,9 @@ El vídeo de la carta (`asi_se_monta_un_ramen.webm`) es un pase de cinco de esta
 
 | Qué | De dónde sale |
 |---|---|
-| Campos del formulario | Biblioteca *Simple Design System* de Figma, sin modificar (`Input Field`, `Textarea Field` y `Checkbox Field`) |
-| Resto de componentes | Propios (página `Componentes`) |
+| Campos del formulario (en Figma) | Biblioteca *Simple Design System* de Figma, sin modificar (`Input Field`, `Textarea Field` y `Checkbox Field`) |
+| Resto de componentes (en Figma) | Propios (página `Componentes`) |
+| Web | HTML, CSS y JavaScript sin librerías |
 | Tipografías | [Dela Gothic One](https://fonts.google.com/specimen/Dela+Gothic+One) e [Inter](https://fonts.google.com/specimen/Inter) (Google Fonts) |
 
 ## Cómo poner las fotos con el plugin Unsplash
@@ -58,4 +59,4 @@ Sin nada seleccionado, el plugin crea una capa nueva. Si no carga: descargar la 
 
 ## Entrega
 
-`MARTINEZ_CORRAL_ALEJANDRO_Restaurante.zip`. El enunciado pide una sola carpeta `restaurante/` con la web y `diseño.pdf` juntos: al entregar, copiar ahí el contenido de `restaurante-html/` y el PDF de `restaurante-figma/`.
+`MARTINEZ_CORRAL_ALEJANDRO_Restaurante.zip` con la carpeta `restaurante/` (la web y `diseño.pdf`).
